@@ -381,15 +381,15 @@
       <p>Выберите один из пяти классов выпуска 1979 года:</p>
 
       <div class="class-tabs">
-        <button class="tab-btn" onclick="openClass(event, 'class1')">10 «А» класс</button>
+        <button class="tab-btn active" onclick="openClass(event, 'class1')">10 «А» класс</button>
         <button class="tab-btn" onclick="openClass(event, 'class2')">10 «Б» класс</button>
-        <button class="tab-btn active" onclick="openClass(event, 'class3')">10 «В» класс</button>
+        <button class="tab-btn" onclick="openClass(event, 'class3')">10 «В» класс</button>
         <button class="tab-btn" onclick="openClass(event, 'class4')">10 «Г» класс</button>
         <button class="tab-btn" onclick="openClass(event, 'class5')">10 «Д» класс</button>
       </div>
 
       <!-- 10 "А" -->
-      <div id="class1" class="class-panel">
+      <div id="class1" class="class-panel active">
         <div class="teacher-box">
           <strong>Классный руководитель:</strong> уточняется
         </div>
@@ -474,7 +474,7 @@
       </div>
 
       <!-- 10 "В" -->
-      <div id="class3" class="class-panel active">
+      <div id="class3" class="class-panel">
         <div class="teacher-box">
           <strong>Классный руководитель:</strong> Сивцева Ульяна Александровна
         </div>
@@ -866,6 +866,45 @@
       </div>
 
       <div class="photo-card">
+        <img src="Screenshot_20261221_171901.jpg" alt="VI &quot;A&quot; класс Восьмилетней школы, 1975 г.">
+        <div class="photo-caption">VI "A" класс Восьмилетней школы, 1975 г.</div>
+        <div class="photo-names">
+          <div class="photo-row-title">1 ряд</div>
+          <ol>
+            <li>Соловьев Дима</li>
+            <li>Чернов Петя</li>
+            <li>Попов Андрей</li>
+          </ol>
+
+          <div class="photo-row-title">2 ряд</div>
+          <ol>
+            <li>Эверстов Миша</li>
+            <li>Самсонов Данил</li>
+            <li>Никонов Миша</li>
+            <li>Руфов Вася</li>
+            <li>Винокуров Кеша</li>
+            <li>Матвеев Степа</li>
+            <li>Тихонов Евтропий</li>
+            <li>Ядреев Саша</li>
+            <li>Попов Дима</li>
+          </ol>
+
+          <div class="photo-row-title">3 ряд</div>
+          <ol>
+            <li>Бочкарева Вера</li>
+            <li>Лукина Таня</li>
+            <li>Руфова Лена</li>
+            <li>Дорофеева Роза</li>
+            <li>Охлопкова Маша</li>
+            <li>Протоьяконова Анфиса Петровна</li>
+            <li>Дьячковская Саргылана</li>
+            <li>Саввина Рита</li>
+            <li>Колесова Аэлита</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="photo-card">
         <img src="Screenshot_20261124_145022.jpg" alt="VI «Б» класс, 1974–1975 учебные г.г.">
         <div class="photo-caption">VI «Б» класс, 1974–1975 учебные г.г.</div>
         <div class="photo-names">
@@ -970,54 +1009,6 @@
       <div class="photo-card">
         <img src="Screenshot_20261221_171803.jpg" alt="VIII &quot;А&quot; класс Восьмилетней школы, 1977 г.">
         <div class="photo-caption">VIII "А" класс Восьмилетней школы, 1977 г.</div>
-        <div class="photo-names">
-          <div class="photo-row-title">1 ряд</div>
-          <ol>
-            <li>Москвитина Э.И.</li>
-            <li>Чумаевская М.М.</li>
-            <li>Четвертаков А.М.</li>
-            <li>Четвертакова Н.С.</li>
-            <li>Петров В.Н</li>
-            <li>Акимбетова З.Н.</li>
-            <li>Никонова Н.М.</li>
-            <li>Протодьяконова А.П.</li>
-            <li>Николаева Е.С.</li>
-          </ol>
-
-          <div class="photo-row-title">2 ряд</div>
-          <ol>
-            <li>Ядреев Саша</li>
-            <li>Тихонов Евтропий</li>
-            <li>Эверстов Миша</li>
-            <li>Винокуров Кеша</li>
-            <li>Соловьев Дима</li>
-            <li>Дмитриев Андрей</li>
-            <li>Самсонов Данил</li>
-            <li>Тихонов Саша</li>
-            <li>Никонов Миша</li>
-          </ol>
-
-          <div class="photo-row-title">3 ряд</div>
-          <ol>
-            <li>Иванова Мотя</li>
-            <li>Руфова Лена</li>
-            <li>Охлопкова Маша</li>
-            <li>Дьячковская Саргылана</li>
-            <li>Колесова Аэлита</li>
-            <li>Хохолова Надя</li>
-            <li>Антонова Ира</li>
-            <li>Бочкарева Вера</li>
-          </ol>
-
-          <div class="photo-row-title">4 ряд</div>
-          <ol>
-            <li>Гоголева Оля</li>
-            <li>Алексеева Инна</li>
-            <li>Лукина Таня</li>
-            <li>Дорофеева Роза</li>
-            <li>Саввина Рита</li>
-          </ol>
-        </div>
       </div>
 
       <div class="photo-card">
@@ -1326,7 +1317,7 @@
           <ol>
             <li>Никонов Миша - 10 "Г"</li>
             <li>Эверстов Миша - 10 "Г"</li>
-            <li>Москвитин Гриша - 10 "Г"</li>
+            <li>Москвитин Гриша - 10 "В"</li>
             <li>Петров (Белоусов) Витя - 10 "Б"</li>
             <li>Винокурова Аня - 8 "Б"</li>
             <li>Климовский Гриша - 10 "Б"</li>
